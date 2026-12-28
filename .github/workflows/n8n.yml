@@ -1,0 +1,30 @@
+name: n8n
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+defaults: {run: {shell: bash}}
+jobs:
+  extract-from-file:      # the real n8n 3.7.6 image, "Extract from File" on every PDF in pdfs/
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: {persist-credentials: false}
+      - run: |
+          chmod -R a+rX pdfs other/n8n
+          docker run --rm -v "$PWD/pdfs:/home/node/.n8n-files:ro" -v "$PWD/other/n8n:/w:ro" -e N8N_DIAGNOSTICS_ENABLED=false --entrypoint sh n8nio/n8n:3.7.6@sha256:159f0a34add1ebc16dfc788997f2c2d7efafc505527ce735564245520df7d7b4 -c 'n8n --version; node --version; n8n import:workflow --input=/w/workflow.json && n8n execute --id=cjkpdfsurvival01 --rawOutput' > log.txt 2>&1 || true
+          grep -aE '^(v?[0-9]+\.[0-9]+\.[0-9]+)$|cMapUrl|rror' log.txt | cut -c1-300 | sort | uniq -c | head -20
+          python3 - <<'P'
+          import json
+          t = open("log.txt", encoding="utf-8", errors="replace").read(); d = None
+          for i in [k for k, c in enumerate(t) if c == "{" and (k == 0 or t[k-1] == "\n")]:
+              try: d = json.JSONDecoder().raw_decode(t[i:])[0]
+              except ValueError: continue
+              if "data" in d: break
+          if not d or "data" not in d: print(t[-3000:]); raise SystemExit("no result")
+          run = d["data"]["resultData"]["runData"]; files = run["Read files"][0]["data"]["main"][0]; out = run["Extract from File"][0]["data"]["main"][0]
+          want = json.load(open("pdfs/expected.json", encoding="utf-8"))
+          for o in out:
+              f = files[o["pairedItem"]["item"] if isinstance(o["pairedItem"], dict) else o["pairedItem"][0]["item"]]["json"]["fileName"]
+              print(f, "|", json.dumps(o["json"]["text"], ensure_ascii=False)[:120], "| in the file:", json.dumps(want.get(f, want.get(f[:-4])), ensure_ascii=False)[:120])
+          print("status", d.get("status"), "error", d["data"]["resultData"].get("error"))
+          P
