@@ -16,19 +16,27 @@ This repository has 18 small PDFs and a script that checks which readers lose th
 
 16 PDFs, one per encoding, each with one line of Japanese, Chinese or Korean and one line of ASCII. Default settings on a clean Ubuntu machine, unless noted.
 
-| Reader | Lost or wrong, no error | Warning printed |
-|---|---|---|
-| pdf-parse | 16 of 16 | **no** |
-| pdf.js (`pdfjs-dist`) | 16 of 16 | yes |
-| unpdf | 16 of 16 | yes |
-| Poppler `pdftotext` without `poppler-data` | 16 of 16 | yes |
-| pypdf | 5 of 16, wrong characters | yes |
-| pypdfium2, no CJK font on the machine | 1 of 16, the vertical one | **no** |
-| pdf.js with `cMapUrl` | 0 | |
-| unpdf with `pdfjs-dist` installed | 0 | |
-| Poppler with `poppler-data` | 0 | |
-| pypdfium2 with a CJK font on the machine | 0 | |
-| pdfminer.six, pdfplumber, PyMuPDF, MarkItDown | 0 | |
+| Reader | Language | Lost or wrong, no error | Warning printed |
+|---|---|---|---|
+| pdf-parse | JavaScript | 16 of 16 | **no** |
+| pdf-reader | Ruby | 16 of 16, wrong characters | **no** |
+| smalot/pdfparser | PHP | 16 of 16, wrong characters | **no** |
+| ledongthuc/pdf | Go | 14 of 16, wrong characters | **no** |
+| pdf.js (`pdfjs-dist`) | JavaScript | 16 of 16 | yes |
+| unpdf | JavaScript | 16 of 16 | yes |
+| Poppler `pdftotext` without `poppler-data` | C++ | 16 of 16 | yes |
+| pypdf | Python | 5 of 16, wrong characters | yes |
+| pdf2json | JavaScript | 4 of 16, wrong characters | yes |
+| pypdfium2, no CJK font on the machine | Python | 1 of 16, the vertical one | **no** |
+| pdf.js with `cMapUrl` | JavaScript | 0 | |
+| unpdf with `pdfjs-dist` installed | JavaScript | 0 | |
+| Poppler with `poppler-data` | C++ | 0 | |
+| pypdfium2 with a CJK font on the machine | Python | 0 | |
+| pdfminer.six, pdfplumber, PyMuPDF, MarkItDown, docling-parse | Python | 0 | |
+| Apache PDFBox | Java | 0 | |
+| PdfPig | .NET | 0 | |
+
+Two Rust readers fail openly instead, so your program can notice. pdf-extract panics on all 16. lopdf returns an error on 10 and reads the other 6. Support for most of those 10 was [merged on 2026-12-12](https://github.com/J-F-Liu/lopdf/pull/696), after the release measured here (0.48.0).
 
 Measured on 2026-12-28. [RESULTS.md](RESULTS.md) has every file and the versions, and GitHub Actions measures it again each month. If it differs from this table, trust RESULTS.md.
 
@@ -50,13 +58,15 @@ getDocument({ data, cMapUrl, cMapPacked: true });      // pdf-parse: new PDFPars
 
 **pypdf.** Watch for `Advanced encoding ... not implemented yet` in the log. It is a hint, not a verdict: `UniKS-UTF16-H` logs it and is still read correctly.
 
+**pdf-reader, smalot/pdfparser, ledongthuc/pdf.** I know of no setting that fixes these. They read the bytes as if they were another encoding, so the output is not empty, just wrong: `請求書` comes back from smalot/pdfparser as `¿‹‘` with a few invisible characters in between. Checking for empty text does not catch it. Use one of the readers with 0 above for these files.
+
 To find such files among your own PDFs, use [pdf-missing-cjk](https://github.com/neconeco0306/pdf-missing-cjk).
 
 ## Use the PDFs in your own tests
 
 Copy `pdfs/`. `expected.json` has the correct text for each file. They contain no one else's font data and are MIT licensed. `control.pdf` needs no table and should work everywhere. `nonstandard-ja-Identity-H.pdf` breaks a rule of the PDF standard, so it is not counted, but files like it exist.
 
-To add a reader, add a function to `read.py` or `read.mjs`, and its name to `score.py`. To run it:
+To add a reader, add a function to `read.py` or `read.mjs`, or a small program under `other/`, and its name to `score.py`. To run it:
 
 ```
 pip install -r requirements.txt
@@ -67,6 +77,7 @@ python score.py --readers pypdf pdfminer
 
 - The PDFs are synthetic: one short line per encoding. The numbers say how many encodings fail, not how often it happens with real files.
 - One real example: a [77-page guide from Japan's METI](https://web.archive.org/web/20130120233837/http://www.meti.go.jp/policy/alcohol/1seizo-tebiki.pdf) gives 476 characters in pdf.js without the tables and 45,868 with them.
+- docling-parse is the part of Docling that reads the text in a PDF. Docling as a whole, with its models, is not tested.
 - Only text extraction is tested, not how the page looks. Scans and layout are not covered.
 - `ok` means the exact line came back, ignoring spaces. The right characters in another order count as wrong.
 - pdf.js looks at the encoding, not at whether the font is embedded. The test files do not embed fonts, and I have not tested ones that do.
@@ -80,5 +91,7 @@ Written with an AI assistant (Claude). MIT license.
 古い作りの日本語・中国語・韓国語のPDFを読ませると、**文字だけが消えて、エラーも出ない**道具があります。PDFには文字コードの名前だけが書いてあり、読む側が変換の表を持っていないと読めないためです。どの道具で起きるかを、小さなPDFで調べました。
 
 pdf.js、unpdf、pdf-parse と、`poppler-data` のない Poppler は、16種類すべてで文字が消えました。pdf-parse は警告も出しません。どれも、上の「Fix」の設定か追加の部品で直せます。pypdf は5種類で違う字を返しました。
+
+Ruby の pdf-reader と PHP の smalot/pdfparser は16種類すべて、Go の ledongthuc/pdf は14種類で、**警告もなく違う字を返します**。空ではないので、「文字が取れたか」を見るだけでは気づけません。
 
 PDFは自由に自分の試験に使えます。
