@@ -1,5 +1,5 @@
 {
- "versions": "ubuntu-latest, no CJK fonts unless noted. pypdf 7.4.2, pdfminer.six 20260107, pdfplumber 0.11.11, pymupdf 2.3, pypdfium2 5.16.1, markitdown 0.1.10, poppler 26.01.0, pdfjs-dist 6.5.438, unpdf 3.1.0, pdf-parse 2.4.5",
+ "versions": "ubuntu-latest, no CJK fonts unless noted. pypdf 7.4.2, pdfminer.six 20260107, pdfplumber 0.11.11, pymupdf 2.3, pypdfium2 5.16.1, markitdown 0.1.10, docling-parse 7.29.1, poppler 26.01.0, pdfjs-dist 6.5.438, unpdf 3.1.0, pdf-parse 2.4.5, pdf2json 4.1.2, PDFBox 3.0.8, ledongthuc/pdf v0.0.0-20261209143936-5d80f2d4399e, lopdf 0.48.0, pdf-extract 0.12.1, smalot/pdfparser v2.15.0, pdf-reader 2.18.0, PdfPig 0.1.16",
  "results": {
   "pypdf": {
    "ja-90ms-RKSJ-H": {
@@ -737,7 +737,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:22.543251865 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:13.634924720 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-90msp-RKSJ-H": {
@@ -745,7 +745,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:22.543606111 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:13.675854586 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-90ms-RKSJ-V": {
@@ -753,7 +753,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請\n求\n書\n\n合\n計\n金\n額\n\n株\n式\n会\n社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:22.548105154 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:13.824546597 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-EUC-H": {
@@ -761,7 +761,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:22.624652993 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:13.788372370 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-H": {
@@ -769,7 +769,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書　合計金額　株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:23.655285464 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:14.767305489 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-UniJIS-UCS2-H": {
@@ -777,7 +777,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:23.761795115 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:14.845748302 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-UniJIS-UTF16-H": {
@@ -785,7 +785,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:23.755309632 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:14.871330023 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "nonstandard-ja-Identity-H": {
@@ -793,7 +793,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "せいきゅうしょ カタカナ\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:23.729348448 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:14.910073494 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-GBK-EUC-H": {
@@ -801,7 +801,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "发票 合计金额 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:24.673474553 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:15.722754457 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-GB-EUC-H": {
@@ -809,7 +809,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "发票 合计金额 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:24.789945994 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:15.960549191 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-UniGB-UCS2-H": {
@@ -817,7 +817,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "发票 合计金额 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:24.967400290 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:16.003177231 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-UniGB-UTF16-H": {
@@ -825,7 +825,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "发票 合计金额 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:24.816099072 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:15.999439009 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-ETen-B5-H": {
@@ -833,7 +833,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "發票 合計金額 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:25.625761989 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:16.739047218 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-UniCNS-UTF16-H": {
@@ -841,7 +841,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "發票 合計金額 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:25.878025446 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:16.978780358 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ko-KSCms-UHC-H": {
@@ -849,7 +849,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "청구서 합계 금액\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:25.859059437 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:17.255241701 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ko-KSC-EUC-H": {
@@ -857,7 +857,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "청구서 합계 금액\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:26.219944103 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:17.310345149 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ko-UniKS-UTF16-H": {
@@ -865,7 +865,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "청구서 합계 금액\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:26.756601988 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:17.759924647 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "control": {
@@ -873,7 +873,153 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 10:30:26.795373154 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:18:17.957660919 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   }
+  },
+  "docling_parse": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請\n求\n書\n合\n計\n金\n額\n株\n式\n会\n社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "せいきゅうしょ カタカナ\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
     "warned": false
    }
   },
@@ -1749,6 +1895,1174 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\nTotal 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "pdf2json": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書　合計金額　株式会社\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "せいきゅうしょ カタカナ\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "랢욱 뫏볆뷰뛮 폐쿞릫쮾\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.\nWarning: Unsupported CMap: GB-EUC-H\nWarning: Unsupported CMap: GB-EUC-H",
+    "warned": true
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "땯늼 Ꙙ군꫷썂 ꚳ궭꒽ꕱ\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.\nWarning: Unsupported CMap: ETen-B5-H\nWarning: Unsupported CMap: ETen-B5-H",
+    "warned": true
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "쎻놸벭 쟕냨 뇝뻗\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.\nWarning: Unsupported CMap: KSCms-UHC-H\nWarning: Unsupported CMap: KSCms-UHC-H",
+    "warned": true
+   },
+   "ko-KSC-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "쎻놸벭 쟕냨 뇝뻗\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.\nWarning: Unsupported CMap: KSC-EUC-H\nWarning: Unsupported CMap: KSC-EUC-H",
+    "warned": true
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "Warning: Setting up fake worker.",
+    "warned": false
+   }
+  },
+  "PDFBox": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:33 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider loadDiskCache\nINFO: 53 new font files found, font cache will be re-built\nDec 28, 2026 11:18:33 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Building on-disk font cache, this may take a while\nDec 28, 2026 11:18:34 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider addTrueTypeFontImpl\nWARNING: Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory\nDec 28, 2026 11:18:35 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Finished building on-disk font cache, found 53 fonts\nDec 28, 2026 11:18:35 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Gothic",
+    "warned": true
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:33 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider loadDiskCache\nINFO: 53 new font files found, font cache will be re-built\nDec 28, 2026 11:18:33 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Building on-disk font cache, this may take a while\nDec 28, 2026 11:18:34 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider addTrueTypeFontImpl\nWARNING: Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory\nDec 28, 2026 11:18:35 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Finished building on-disk font cache, found 53 fonts\nDec 28, 2026 11:18:35 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-PGothic",
+    "warned": true
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n請\n求\n書\n \n合\n計\n金\n額\n \n株\n式\n会\n社\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:33 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider loadDiskCache\nINFO: 53 new font files found, font cache will be re-built\nDec 28, 2026 11:18:33 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Building on-disk font cache, this may take a while\nDec 28, 2026 11:18:34 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider addTrueTypeFontImpl\nWARNING: Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory\nDec 28, 2026 11:18:35 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Finished building on-disk font cache, found 53 fonts\nDec 28, 2026 11:18:35 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Mincho",
+    "warned": true
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:33 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider loadDiskCache\nINFO: 53 new font files found, font cache will be re-built\nDec 28, 2026 11:18:33 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Building on-disk font cache, this may take a while\nDec 28, 2026 11:18:34 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider addTrueTypeFontImpl\nWARNING: Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory\nDec 28, 2026 11:18:35 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Finished building on-disk font cache, found 53 fonts\nDec 28, 2026 11:18:35 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Ryumin-Light",
+    "warned": true
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n請求書　合計金額　株式会社\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:37 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Ryumin-Light\nDec 28, 2026 11:18:37 AM org.apache.fontbox.cmap.CMap readCode\nWARNING: Invalid character code sequence 0x00 (0000) 0x03 (0003) in CMap H",
+    "warned": true
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:36 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HeiseiKakuGo-W5",
+    "warned": true
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:37 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font KozMinPr6N-Regular",
+    "warned": true
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\nせいきゅうしょ カタカナ\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:37 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Gothic",
+    "warned": true
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:38 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font SimSun",
+    "warned": true
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:39 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font STSong-Light",
+    "warned": true
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:39 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font STSong-Light",
+    "warned": true
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:39 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font SimHei",
+    "warned": true
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:41 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MingLiU",
+    "warned": true
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:41 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MSung-Light",
+    "warned": true
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n청구서 합계 금액\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:41 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Batang",
+    "warned": true
+   },
+   "ko-KSC-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n청구서 합계 금액\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:41 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HYSMyeongJo-Medium",
+    "warned": true
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n청구서 합계 금액\nTotal 12,800",
+    "stderr": "Dec 28, 2026 11:18:42 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HYGoThic-Medium",
+    "warned": true
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "go ledongthuc/pdf": {
+   "ja-90ms-RKSJ-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "������ ���v���z ��������\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "������ ���v���z ��������\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "������ ���v���z ��������\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "������ ���׶��� ��������\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "@A5a=q!!9g7W6b3[!!3t<02q<R\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "��lBf�\u0000 T\b�\b�јM\u0000 h*_\u000fO\u001ay>\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "��lBf�\u0000 T\b�\b�јM\u0000 h*_\u000fO\u001ay>\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "�d�M�V�”�O�`�’���§�»�§�Æ\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "��Ʊ �ϼƽ��� ���޹�˾\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "S�yh\u0000 T\b���ј�\u0000 g\t�PQlS�\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "�o�� �X�p���B �������q\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "v|yh\u0000 T\b�\b�јM\u0000 g\t�PQlS�\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "û���� �հ� �ݾ�\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "û���� �հ� �ݾ�\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "̭�l�\u001c\u0000 �i��\u0000 �\b�a\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "rust pdf-extract": {
+   "ja-90ms-RKSJ-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7320) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding 90ms-RKSJ-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7321) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding 90msp-RKSJ-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7322) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding 90ms-RKSJ-V\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "ja-EUC-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7323) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding EUC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "ja-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7324) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7325) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniJIS-UCS2-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7326) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniJIS-UTF16-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7328) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding GBK-EUC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "zh-GB-EUC-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7329) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding GB-EUC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7330) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniGB-UCS2-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7331) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniGB-UTF16-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "zh-ETen-B5-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7332) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding ETen-B5-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7333) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniCNS-UTF16-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7334) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding KSCms-UHC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "ko-KSC-EUC-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7335) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding KSC-EUC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "thread 'main' (7336) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniKS-UTF16-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "warned": true
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "rust lopdf": {
+   "ja-90ms-RKSJ-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "Error: CharacterEncoding",
+    "warned": true
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "Error: CharacterEncoding",
+    "warned": true
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "Error: CharacterEncoding",
+    "warned": true
+   },
+   "ja-EUC-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "Error: CharacterEncoding",
+    "warned": true
+   },
+   "ja-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "Error: CharacterEncoding",
+    "warned": true
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "dMVO‘§»§˘\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "Error: CharacterEncoding",
+    "warned": true
+   },
+   "zh-GB-EUC-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "Error: CharacterEncoding",
+    "warned": true
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "Error: CharacterEncoding",
+    "warned": true
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "Error: CharacterEncoding",
+    "warned": true
+   },
+   "ko-KSC-EUC-H": {
+    "result": "error",
+    "recall": 0.0,
+    "ascii": false,
+    "text": "",
+    "stderr": "Error: CharacterEncoding",
+    "warned": true
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "php smalot/pdfparser": {
+   "ja-90ms-RKSJ-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "¿‹‘ ‡Œv‹àŠz Š”Ž®‰ïŽÐ\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "¿‹‘ ‡Œv‹àŠz Š”Ž®‰ïŽÐ\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "¿‹‘ ‡Œv‹àŠz Š”Ž®‰ïŽÐ\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "ÀÁµá½ñ ¹ç·×¶â³Û ³ô¼°²ñ¼Ò\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "@A5a=q!!9g7W6b3[!!3t<02q<R\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "ŠËlBfø\u0000 T\bŠ\b‘Ñ˜M\u0000 h*_\u000fO\u001ay>\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "ŠËlBfø\u0000 T\bŠ\b‘Ñ˜M\u0000 h*_\u000fO\u001ay>\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "\u0003d\u0003M\u0003V\u0003Ž\u0003O\u0003`\u0003\u0000\u0001\u0003§\u0003»\u0003§\u0003Æ\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "·¢Æ± ºÏ¼Æ½ð¶î ÓÐÏÞ¹«Ë¾\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "·¢Æ± ºÏ¼Æ½ð¶î ÓÐÏÞ¹«Ë¾\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "SÑyh\u0000 T\b‹¡‘Ñ˜\u0000 g –PQlSø\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "SÑyh\u0000 T\b‹¡‘Ñ˜\u0000 g –PQlSø\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "µo²¼ ¦X­pª÷ÃB ¦³­­¤½¥q\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "v|yh\u0000 T\bŠ\b‘Ñ˜M\u0000 g –PQlSø\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Ã»±¸¼­ ÇÕ°è ±Ý¾×\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Ã»±¸¼­ ÇÕ°è ±Ý¾×\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Ì­­lÁ\u001c\u0000 Õi¬Ä\u0000 ®\bÅa\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "ruby pdf-reader": {
+   "ja-90ms-RKSJ-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "¿ vàz ﬁï—\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "¿ vàz ﬁï—\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "¿ vàz ﬁï—\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "À`µÆ‰æ „ç•×¶â‡Û ‡ô…°†æ…Ò\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "@A5a=q!!9g7W6b3[!!3t<02q<R\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "¸lBfł▯ T▯▯ÑM▯ h*_▯O▯y>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "¸lBfł▯ T▯▯ÑM▯ h*_▯O▯y>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "͍͖ͤΎ͏͠ΐ▯ΧλΧφ\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "•¢˘– ”ˇ…˘‰ð¶î Ó—ˇÞ„«¸¾\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "•¢˘– ”ˇ…˘‰ð¶î Ó—ˇÞ„«¸¾\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "SÑyh▯ T▯¡Ñ▯ g\tPQlSł\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "SÑyh▯ T▯¡Ñ▯ g\tPQlSł\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "µo†… ƒX›p“÷ˆB ƒ‡››⁄‰¥q\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "v|yh▯ T▯▯ÑM▯ g\tPQlSł\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "ˆ»–‚…› ˙Õ°Ł –Ý¾×\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "ˆ»–‚…› ˙Õ°Ł –Ý¾×\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Ì››l`▯▯ Õi‹˜▯ ﬁ▯¯a\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  ".NET PdfPig": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請\n求\n書\n合\n計\n金\n額\n株\n式\n会\n社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書　合計金額　株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "せいきゅうしょ カタカナ\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
     "stderr": "",
     "warned": false
    }
