@@ -1,6 +1,6 @@
 name: run
 on:
-  push: {branches: [main], paths-ignore: ["*.md", "results.json"]}
+  push: {branches: [main], paths-ignore: ["*.md", "results*.json"]}
   schedule: [{cron: "17 3 1 * *"}]
   workflow_dispatch:
 permissions: {contents: read}
@@ -16,6 +16,8 @@ jobs:
         with: {python-version: "3.12"}
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with: {node-version: "22"}
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: {repository: neconeco0306/cjk-pdf-repair, path: cjk-pdf-repair, persist-credentials: false}
       - run: python test.py
       - run: pip install -q -r requirements.txt
       - run: sudo apt-get install -y -q --no-install-recommends poppler-utils
@@ -52,13 +54,15 @@ jobs:
           )
           if fc-list :lang=ja | grep -q . || dpkg -s poppler-data >/dev/null 2>&1; then echo "this machine already has CJK fonts or poppler-data"; exit 1; fi
           python score.py --versions "ubuntu-latest, no CJK fonts unless noted. $V"
+          python repaired.py
+          python score.py --pdfs pdfs-repaired --out results-repaired --versions "the same machine and versions as in RESULTS.md"
           sudo apt-get install -y -q --no-install-recommends poppler-data
           python score.py --add --readers pdftotext --label " + poppler-data"
           sudo apt-get install -y -q --no-install-recommends fonts-noto-cjk
           python score.py --add --readers pypdfium2 --label " + CJK font" | tee -a "$GITHUB_STEP_SUMMARY"
       - if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with: {name: results, path: "RESULTS.md\nresults.json"}
+        with: {name: results, path: "RESULTS*.md\nresults*.json"}
   save:
     needs: measure
     runs-on: ubuntu-latest
@@ -69,4 +73,4 @@ jobs:
         with: {name: results}
       - run: |
           git config user.name github-actions[bot]; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add RESULTS.md results.json; git diff --cached --quiet || { git commit -qm "Update results"; git push -q; }
+          git add RESULTS*.md results*.json; git diff --cached --quiet || { git commit -qm "Update results"; git push -q; }

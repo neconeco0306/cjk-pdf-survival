@@ -9,5 +9,7 @@ class T(unittest.TestCase):
         for n, c in make_pdfs.CASES.items():
             with open(os.path.join(score.H, "pdfs", n + ".pdf"), "rb") as f: self.assertEqual(f.read(), make_pdfs.build(*c), n)
     def test_no_home_folder_in_results(self):
-        with open(os.path.join(score.H, "results.json"), encoding="utf-8") as f: self.assertNotRegex(f.read(), r"/(Users|home)/(?!runner/)")
+        for n in os.listdir(score.H):
+          if n.startswith("results"):
+            with open(os.path.join(score.H, n), encoding="utf-8") as f: self.assertNotRegex(f.read(), r"/(Users|home)/(?!runner/)")
 unittest.main()

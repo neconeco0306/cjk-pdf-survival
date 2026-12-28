@@ -8,3 +8,5 @@ other/dotnet/obj/
 other/pdfbox.jar
 package-lock.json
 vendor/
+cjk-pdf-repair/
+pdfs-repaired/
