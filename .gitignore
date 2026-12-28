@@ -1,4 +1,10 @@
-node_modules
-package-lock.json
 __pycache__
 js-*/read.mjs
+node_modules
+other/*/target/
+other/bin/
+other/dotnet/bin/
+other/dotnet/obj/
+other/pdfbox.jar
+package-lock.json
+vendor/

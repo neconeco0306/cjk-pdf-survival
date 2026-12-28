@@ -4,3 +4,4 @@ pdfplumber
 pymupdf
 pypdfium2
 markitdown[pdf]
+docling-parse

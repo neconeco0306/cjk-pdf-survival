@@ -12,6 +12,11 @@ const readers = {
   "pdfjs-cmaps": () => pdfjs({ cMapUrl: path.join(path.dirname(createRequire(import.meta.url).resolve("pdfjs-dist/package.json")), "cmaps") + "/", cMapPacked: true }),
   "unpdf": async () => (await (await import("unpdf")).extractText(data(), { mergePages: true })).text,
   "unpdf+pdfjs-dist": async () => (await (await import("unpdf")).extractText(data(), { mergePages: true })).text,
+  "pdf2json": async () => {
+    const m = await import("pdf2json"), P = m.default ?? m.PDFParser, p = new P(null, true);
+    await new Promise((ok, no) => { p.on("pdfParser_dataReady", ok); p.on("pdfParser_dataError", e => no(e.parserError ?? e)); p.parseBuffer(fs.readFileSync(file)); });
+    return p.getRawTextContent().replace(/^-+Page \(\d+\) Break-+$/gm, "");
+  },
   "pdf-parse": async () => { const { PDFParse } = await import("pdf-parse"); const p = new PDFParse({ data: data() }); const r = await p.getText(); await p.destroy(); return r.text; },
 };
 const t = await readers[reader](); fs.writeSync(1, t); process.exit(0);

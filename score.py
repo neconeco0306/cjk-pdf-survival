@@ -4,8 +4,10 @@ import argparse, collections, concurrent.futures as cf, json, os, re, subprocess
 
 H = os.path.dirname(os.path.abspath(__file__)); ASCII = "Total12,800"
 PAGE = re.compile(r"^-- \d+ of \d+ --$", re.M)            # pdf-parse writes this line between pages
-PY = ["pypdf", "pdfminer", "pdfplumber", "pymupdf", "pypdfium2", "markitdown", "pdftotext"]
-JS = {"pdfjs-default": "js-pdfjs-dist", "pdfjs-cmaps": "js-pdfjs-dist", "unpdf": "js-unpdf", "unpdf+pdfjs-dist": "js-unpdf-with-pdfjs-dist", "pdf-parse": "js-pdf-parse"}
+PY = ["pypdf", "pdfminer", "pdfplumber", "pymupdf", "pypdfium2", "markitdown", "docling_parse", "pdftotext"]
+JS = {"pdfjs-default": "js-pdfjs-dist", "pdfjs-cmaps": "js-pdfjs-dist", "unpdf": "js-unpdf", "unpdf+pdfjs-dist": "js-unpdf-with-pdfjs-dist", "pdf-parse": "js-pdf-parse", "pdf2json": "js-pdf2json"}
+OTHER = {"PDFBox": ["java", "-jar", "other/pdfbox.jar", "export:text", "-console", "-encoding", "UTF-8", "-i"], "go ledongthuc/pdf": ["other/bin/go"], "rust pdf-extract": ["other/bin/rust", "pdf-extract"], "rust lopdf": ["other/bin/rust", "lopdf"],
+         "php smalot/pdfparser": ["php", "other/php/read.php"], "ruby pdf-reader": ["ruby", "other/ruby/read.rb"], ".NET PdfPig": ["dotnet", "other/bin/dotnet/reader.dll"]}
 MARK = {"ok": "ok", "garbled": "WRONG", "lost": "LOST", "error": "error"}
 
 
@@ -22,6 +24,7 @@ def judge(want, got, code):
 def run(reader, pdf):
     if reader in JS:
         d = os.path.join(H, JS[reader]); s = os.path.join(d, "read.mjs"); cmd = ["node", s, reader, pdf]
+    elif reader in OTHER: cmd = [os.path.join(H, x) if x.startswith("other/") else x for x in OTHER[reader]] + [pdf]
     else: cmd = [sys.executable, os.path.join(H, "read.py"), reader, pdf]
     try: p = subprocess.run(cmd, capture_output=True, timeout=120)
     except subprocess.TimeoutExpired: return 1, "", "timeout"
@@ -32,7 +35,7 @@ def noise(line): return re.sub(r"\d+", "0", line.strip())           # log lines 
 
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("--readers", nargs="*", default=PY + list(JS)); a.add_argument("--versions", default="")
+    a = argparse.ArgumentParser(); a.add_argument("--readers", nargs="*", default=PY + list(JS) + list(OTHER)); a.add_argument("--versions", default="")
     a.add_argument("--label", default="", help="added to the reader names, for a second run in a different setup"); a.add_argument("--add", action="store_true", help="keep what results.json already has")
     o = a.parse_args(); path = os.path.join(H, "results.json")
     exp = json.load(open(os.path.join(H, "pdfs/expected.json"), encoding="utf-8")); jobs = [(r, c) for r in o.readers for c in exp]

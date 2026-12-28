@@ -20,13 +20,33 @@ jobs:
       - run: pip install -q -r requirements.txt
       - run: sudo apt-get install -y -q --no-install-recommends poppler-utils
       - run: for d in js-*; do cp read.mjs $d/; (cd $d && npm install --ignore-scripts --no-audit --no-fund); done
+      - name: build the readers in other languages
+        run: |
+          mkdir -p other/bin
+          V=$(curl -fsS https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox-app/maven-metadata.xml | sed -n 's:.*<release>\(.*\)</release>.*:\1:p')
+          curl -fsS -o other/pdfbox.jar "https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox-app/$V/pdfbox-app-$V.jar"
+          echo "$(curl -fsS "https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox-app/$V/pdfbox-app-$V.jar.sha1" | cut -c1-40)  other/pdfbox.jar" | sha1sum -c
+          (cd other/go && go get github.com/ledongthuc/pdf@latest && go build -o ../bin/go .)
+          (cd other/rust && cargo build -q --release && cp target/release/reader ../bin/rust)
+          (cd other/php && composer install -q --no-interaction --no-scripts --no-plugins)
+          gem install --user-install --no-document pdf-reader
+          dotnet publish other/dotnet -c Release -o other/bin/dotnet --nologo -v q
+          {
+            echo "PDFBox $V"
+            (cd other/go && go list -m -f 'ledongthuc/pdf {{.Version}}' github.com/ledongthuc/pdf)
+            (cd other/rust && cargo metadata --format-version 1 | python -c 'import json,sys; m=json.load(sys.stdin); d={x["name"]: x["pkg"] for x in next(n for n in m["resolve"]["nodes"] if "reader" in n["id"])["deps"]}; [print(p["name"], p["version"]) for p in m["packages"] if p["id"] in d.values()]')
+            (cd other/php && composer show smalot/pdfparser --format=json | python -c 'import json,sys; print("smalot/pdfparser", json.load(sys.stdin)["versions"][0])')
+            ruby -e 'require "pdf-reader"; puts "pdf-reader " + Gem.loaded_specs["pdf-reader"].version.to_s'
+            dotnet list other/dotnet package --format json | python -c 'import json,sys; print("PdfPig", json.load(sys.stdin)["projects"][0]["frameworks"][0]["topLevelPackages"][0]["resolvedVersion"])'
+          } | tee other/bin/versions
       - name: score
         run: |
           V=$(python - <<'P'
           import importlib.metadata as m, json, subprocess
-          v = [f"{p} {m.version(p)}" for p in ("pypdf","pdfminer.six","pdfplumber","pymupdf","pypdfium2","markitdown")]
+          v = [f"{p} {m.version(p)}" for p in ("pypdf","pdfminer.six","pdfplumber","pymupdf","pypdfium2","markitdown","docling-parse")]
           v.append("poppler " + subprocess.run(["pdftotext","-v"],capture_output=True,text=True).stderr.split()[2])
-          for d, p in (("js-pdfjs-dist","pdfjs-dist"),("js-unpdf","unpdf"),("js-pdf-parse","pdf-parse")): v.append(p + " " + json.load(open(f"{d}/node_modules/{p}/package.json"))["version"])
+          for d, p in (("js-pdfjs-dist","pdfjs-dist"),("js-unpdf","unpdf"),("js-pdf-parse","pdf-parse"),("js-pdf2json","pdf2json")): v.append(p + " " + json.load(open(f"{d}/node_modules/{p}/package.json"))["version"])
+          v += open("other/bin/versions").read().splitlines()
           print(", ".join(v))
           P
           )
