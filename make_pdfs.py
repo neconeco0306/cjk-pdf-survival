@@ -70,8 +70,8 @@ def build(enc, order, font, text, raw, own):
             b"<</Type/FontDescriptor/FontName/%s/Flags 4/FontBBox[0 -137 1000 859]/ItalicAngle 0/Ascent 859/Descent -137/CapHeight 700/StemV 80%s>>" % (font.encode(), b"/FontFile2 10 0 R" if own else b""),
             b"<</Type/Font/Subtype/Type1/BaseFont/Helvetica/Encoding/WinAnsiEncoding>>"]
     if own:
-        objs.append(stream(b"/CIDInit /ProcSet findresource begin 12 dict begin begincmap /CMapName /T def /CMapType 2 def\n1 begincodespacerange <0000> <FFFF> endcodespacerange\n"
-                           + b"%d beginbfchar\n" % len(GLYPHS) + b"".join(b"<%s> <%s>\n" % (numbered(c).hex().encode(), u16(c).hex().encode()) for c in GLYPHS) + b"endbfchar\nendcmap end end"))
+        objs.append(stream(b"/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (Adobe)\n/Ordering (UCS)\n/Supplement 0\n>> def\n/CMapName /Adobe-Identity-UCS def\n/CMapType 2 def\n1 begincodespacerange\n<0000> <FFFF>\nendcodespacerange\n"
+                           + b"%d beginbfchar\n" % len(GLYPHS) + b"".join(b"<%s> <%s>\n" % (numbered(c).hex().encode(), u16(c).hex().encode()) for c in GLYPHS) + b"endbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend"))
         f = tiny_font(len(GLYPHS)+1); objs.append(b"<</Length %d/Length1 %d>>\nstream\n%s\nendstream" % (len(f), len(f), f))
     out, at = b"%PDF-1.5\n%\xe2\xe3\xcf\xd3\n", []
     for i, o in enumerate(objs, 1): at.append(len(out)); out += b"%d 0 obj\n%s\nendobj\n" % (i, o)
