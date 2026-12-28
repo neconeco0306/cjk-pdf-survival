@@ -58,7 +58,9 @@ getDocument({ data, cMapUrl, cMapPacked: true });      // pdf-parse: new PDFPars
 
 **pypdf.** Watch for `Advanced encoding ... not implemented yet` in the log. It is a hint, not a verdict: `UniKS-UTF16-H` logs it and is still read correctly.
 
-**pdf-reader, smalot/pdfparser, ledongthuc/pdf.** I know of no setting that fixes these. They read the bytes as if they were another encoding, so the output is not empty, just wrong: `請求書` comes back from smalot/pdfparser as `¿‹‘` with a few invisible characters in between. Checking for empty text does not catch it. Use one of the readers with 0 above for these files.
+**pdf-reader, smalot/pdfparser, ledongthuc/pdf.** I know of no setting that fixes these. They read the bytes as if they were another encoding, so the output is not empty, just wrong: `請求書` comes back from smalot/pdfparser as `¿‹‘` with a few invisible characters in between. Checking for empty text does not catch it. Use one of the readers with 0 above for these files, or repair the PDF first.
+
+**Any reader: repair the PDF.** If you cannot change the reader or its settings, [cjk-pdf-repair](https://github.com/neconeco0306/cjk-pdf-repair), which I also wrote, makes a copy of the PDF that does not need these tables. After it, all the setups above read all 16, except that pypdfium2 without a CJK font and ledongthuc/pdf still miss the vertical one ([RESULTS-REPAIRED.md](RESULTS-REPAIRED.md)).
 
 To find such files among your own PDFs, use [pdf-missing-cjk](https://github.com/neconeco0306/pdf-missing-cjk).
 
@@ -93,5 +95,7 @@ Written with an AI assistant (Claude). MIT license.
 pdf.js、unpdf、pdf-parse と、`poppler-data` のない Poppler は、16種類すべてで文字が消えました。pdf-parse は警告も出しません。どれも、上の「Fix」の設定か追加の部品で直せます。pypdf は5種類で違う字を返しました。
 
 Ruby の pdf-reader と PHP の smalot/pdfparser は16種類すべて、Go の ledongthuc/pdf は14種類で、**警告もなく違う字を返します**。空ではないので、「文字が取れたか」を見るだけでは気づけません。
+
+読む道具を変えられない時は、[cjk-pdf-repair](https://github.com/neconeco0306/cjk-pdf-repair) でPDFの方を直せます。元のファイルは残ります。
 
 PDFは自由に自分の試験に使えます。
