@@ -737,7 +737,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:34.395343632 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:30.425808155 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-90msp-RKSJ-H": {
@@ -745,7 +745,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:34.417296513 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:30.466198933 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-90ms-RKSJ-V": {
@@ -753,7 +753,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請\n求\n書\n\n合\n計\n金\n額\n\n株\n式\n会\n社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:34.605638040 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:30.577675367 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-EUC-H": {
@@ -761,7 +761,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:34.551180831 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:30.533840372 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-H": {
@@ -769,7 +769,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書　合計金額　株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:35.591337440 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:31.305945623 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-UniJIS-UCS2-H": {
@@ -777,7 +777,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:35.664902017 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:31.284128903 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-UniJIS-UTF16-H": {
@@ -785,7 +785,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:35.652219105 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:31.435188040 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "nonstandard-ja-Identity-H": {
@@ -793,7 +793,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "せいきゅうしょ カタカナ\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:35.703205522 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:31.428921006 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-GBK-EUC-H": {
@@ -801,7 +801,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "发票 合计金额 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:36.629805398 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:31.891730577 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-GB-EUC-H": {
@@ -809,7 +809,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "发票 合计金额 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:36.615188407 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:32.090317372 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-UniGB-UCS2-H": {
@@ -817,7 +817,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "发票 合计金额 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:36.790257500 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:32.243843719 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-UniGB-UTF16-H": {
@@ -825,7 +825,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "发票 合计金额 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:36.761953630 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:32.193673463 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-ETen-B5-H": {
@@ -833,7 +833,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "發票 合計金額 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:37.786968137 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:32.663216602 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-UniCNS-UTF16-H": {
@@ -841,7 +841,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "發票 合計金額 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:37.776844804 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:32.837370213 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ko-KSCms-UHC-H": {
@@ -849,7 +849,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "청구서 합계 금액\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:37.839333690 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:32.978189984 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ko-KSC-EUC-H": {
@@ -857,7 +857,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "청구서 합계 금액\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:37.820870893 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:33.184525745 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ko-UniKS-UTF16-H": {
@@ -865,7 +865,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "청구서 합계 금액\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:38.788799562 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:33.360852732 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "control": {
@@ -873,7 +873,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 11:35:38.855960502 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-28 11:46:33.663369212 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    }
   },
@@ -2051,7 +2051,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:35:55 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider loadDiskCache\nINFO: 53 new font files found, font cache will be re-built\nDec 28, 2026 11:35:55 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Building on-disk font cache, this may take a while\nDec 28, 2026 11:35:56 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider addTrueTypeFontImpl\nWARNING: Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory\nDec 28, 2026 11:35:57 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Finished building on-disk font cache, found 53 fonts\nDec 28, 2026 11:35:57 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Gothic",
+    "stderr": "Dec 28, 2026 11:46:45 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider loadDiskCache\nINFO: 53 new font files found, font cache will be re-built\nDec 28, 2026 11:46:45 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Building on-disk font cache, this may take a while\nDec 28, 2026 11:46:45 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider addTrueTypeFontImpl\nWARNING: Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory\nDec 28, 2026 11:46:46 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Finished building on-disk font cache, found 53 fonts\nDec 28, 2026 11:46:46 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Gothic",
     "warned": true
    },
    "ja-90msp-RKSJ-H": {
@@ -2059,7 +2059,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:35:55 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider loadDiskCache\nINFO: 53 new font files found, font cache will be re-built\nDec 28, 2026 11:35:55 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Building on-disk font cache, this may take a while\nDec 28, 2026 11:35:56 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider addTrueTypeFontImpl\nWARNING: Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory\nDec 28, 2026 11:35:57 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Finished building on-disk font cache, found 53 fonts\nDec 28, 2026 11:35:57 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-PGothic",
+    "stderr": "Dec 28, 2026 11:46:45 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider loadDiskCache\nINFO: 53 new font files found, font cache will be re-built\nDec 28, 2026 11:46:45 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Building on-disk font cache, this may take a while\nDec 28, 2026 11:46:45 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider addTrueTypeFontImpl\nWARNING: Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory\nDec 28, 2026 11:46:46 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Finished building on-disk font cache, found 53 fonts\nDec 28, 2026 11:46:46 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-PGothic",
     "warned": true
    },
    "ja-90ms-RKSJ-V": {
@@ -2067,7 +2067,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請\n求\n書\n \n合\n計\n金\n額\n \n株\n式\n会\n社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:35:55 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider loadDiskCache\nINFO: 53 new font files found, font cache will be re-built\nDec 28, 2026 11:35:55 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Building on-disk font cache, this may take a while\nDec 28, 2026 11:35:56 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider addTrueTypeFontImpl\nWARNING: Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory\nDec 28, 2026 11:35:57 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Finished building on-disk font cache, found 53 fonts\nDec 28, 2026 11:35:57 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Mincho",
+    "stderr": "Dec 28, 2026 11:46:45 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider loadDiskCache\nINFO: 53 new font files found, font cache will be re-built\nDec 28, 2026 11:46:45 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Building on-disk font cache, this may take a while\nDec 28, 2026 11:46:45 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider addTrueTypeFontImpl\nWARNING: Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory\nDec 28, 2026 11:46:46 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Finished building on-disk font cache, found 53 fonts\nDec 28, 2026 11:46:46 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Mincho",
     "warned": true
    },
    "ja-EUC-H": {
@@ -2075,7 +2075,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:35:55 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider loadDiskCache\nINFO: 53 new font files found, font cache will be re-built\nDec 28, 2026 11:35:55 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Building on-disk font cache, this may take a while\nDec 28, 2026 11:35:56 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider addTrueTypeFontImpl\nWARNING: Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory\nDec 28, 2026 11:35:57 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Finished building on-disk font cache, found 53 fonts\nDec 28, 2026 11:35:57 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Ryumin-Light",
+    "stderr": "Dec 28, 2026 11:46:45 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider loadDiskCache\nINFO: 53 new font files found, font cache will be re-built\nDec 28, 2026 11:46:45 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Building on-disk font cache, this may take a while\nDec 28, 2026 11:46:45 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider addTrueTypeFontImpl\nWARNING: Could not load font file '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf': 'loca' table is mandatory\nDec 28, 2026 11:46:46 AM org.apache.pdfbox.pdmodel.font.FileSystemFontProvider <init>\nINFO: Finished building on-disk font cache, found 53 fonts\nDec 28, 2026 11:46:46 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Ryumin-Light",
     "warned": true
    },
    "ja-H": {
@@ -2083,7 +2083,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請求書　合計金額　株式会社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:35:59 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Ryumin-Light\nDec 28, 2026 11:35:59 AM org.apache.fontbox.cmap.CMap readCode\nWARNING: Invalid character code sequence 0x00 (0000) 0x03 (0003) in CMap H",
+    "stderr": "Dec 28, 2026 11:46:47 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Ryumin-Light\nDec 28, 2026 11:46:47 AM org.apache.fontbox.cmap.CMap readCode\nWARNING: Invalid character code sequence 0x00 (0000) 0x03 (0003) in CMap H",
     "warned": true
    },
    "ja-UniJIS-UCS2-H": {
@@ -2091,7 +2091,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:35:59 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HeiseiKakuGo-W5",
+    "stderr": "Dec 28, 2026 11:46:47 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HeiseiKakuGo-W5",
     "warned": true
    },
    "ja-UniJIS-UTF16-H": {
@@ -2099,7 +2099,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:35:58 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font KozMinPr6N-Regular",
+    "stderr": "Dec 28, 2026 11:46:47 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font KozMinPr6N-Regular",
     "warned": true
    },
    "nonstandard-ja-Identity-H": {
@@ -2107,7 +2107,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\nせいきゅうしょ カタカナ\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:35:59 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Gothic",
+    "stderr": "Dec 28, 2026 11:46:47 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Gothic",
     "warned": true
    },
    "zh-GBK-EUC-H": {
@@ -2115,7 +2115,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n发票 合计金额 有限公司\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:36:01 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font SimSun",
+    "stderr": "Dec 28, 2026 11:46:48 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font SimSun",
     "warned": true
    },
    "zh-GB-EUC-H": {
@@ -2123,7 +2123,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n发票 合计金额 有限公司\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:36:01 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font STSong-Light",
+    "stderr": "Dec 28, 2026 11:46:48 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font STSong-Light",
     "warned": true
    },
    "zh-UniGB-UCS2-H": {
@@ -2131,7 +2131,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n发票 合计金额 有限公司\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:36:01 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font STSong-Light",
+    "stderr": "Dec 28, 2026 11:46:49 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font STSong-Light",
     "warned": true
    },
    "zh-UniGB-UTF16-H": {
@@ -2139,7 +2139,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n发票 合计金额 有限公司\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:36:01 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font SimHei",
+    "stderr": "Dec 28, 2026 11:46:49 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font SimHei",
     "warned": true
    },
    "zh-ETen-B5-H": {
@@ -2147,7 +2147,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n發票 合計金額 有限公司\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:36:03 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MingLiU",
+    "stderr": "Dec 28, 2026 11:46:50 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MingLiU",
     "warned": true
    },
    "zh-UniCNS-UTF16-H": {
@@ -2155,7 +2155,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n發票 合計金額 有限公司\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:36:02 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MSung-Light",
+    "stderr": "Dec 28, 2026 11:46:50 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MSung-Light",
     "warned": true
    },
    "ko-KSCms-UHC-H": {
@@ -2163,7 +2163,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n청구서 합계 금액\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:36:03 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Batang",
+    "stderr": "Dec 28, 2026 11:46:50 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Batang",
     "warned": true
    },
    "ko-KSC-EUC-H": {
@@ -2171,7 +2171,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n청구서 합계 금액\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:36:03 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HYSMyeongJo-Medium",
+    "stderr": "Dec 28, 2026 11:46:50 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HYSMyeongJo-Medium",
     "warned": true
    },
    "ko-UniKS-UTF16-H": {
@@ -2179,7 +2179,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n청구서 합계 금액\nTotal 12,800",
-    "stderr": "Dec 28, 2026 11:36:04 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HYGoThic-Medium",
+    "stderr": "Dec 28, 2026 11:46:51 AM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HYGoThic-Medium",
     "warned": true
    },
    "control": {
@@ -2343,7 +2343,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7483) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding 90ms-RKSJ-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7251) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding 90ms-RKSJ-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "ja-90msp-RKSJ-H": {
@@ -2351,7 +2351,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7484) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding 90msp-RKSJ-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7250) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding 90msp-RKSJ-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "ja-90ms-RKSJ-V": {
@@ -2359,7 +2359,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7485) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding 90ms-RKSJ-V\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7252) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding 90ms-RKSJ-V\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "ja-EUC-H": {
@@ -2367,7 +2367,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7486) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding EUC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7253) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding EUC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "ja-H": {
@@ -2375,7 +2375,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7487) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7254) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "ja-UniJIS-UCS2-H": {
@@ -2383,7 +2383,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7488) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniJIS-UCS2-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7255) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniJIS-UCS2-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "ja-UniJIS-UTF16-H": {
@@ -2391,7 +2391,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7489) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniJIS-UTF16-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7256) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniJIS-UTF16-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "nonstandard-ja-Identity-H": {
@@ -2407,7 +2407,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7491) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding GBK-EUC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7258) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding GBK-EUC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "zh-GB-EUC-H": {
@@ -2415,7 +2415,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7492) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding GB-EUC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7259) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding GB-EUC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "zh-UniGB-UCS2-H": {
@@ -2423,7 +2423,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7493) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniGB-UCS2-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7260) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniGB-UCS2-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "zh-UniGB-UTF16-H": {
@@ -2431,7 +2431,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7494) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniGB-UTF16-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7261) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniGB-UTF16-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "zh-ETen-B5-H": {
@@ -2439,7 +2439,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7495) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding ETen-B5-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7262) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding ETen-B5-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "zh-UniCNS-UTF16-H": {
@@ -2447,7 +2447,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7496) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniCNS-UTF16-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7263) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniCNS-UTF16-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "ko-KSCms-UHC-H": {
@@ -2455,7 +2455,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7497) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding KSCms-UHC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7264) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding KSCms-UHC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "ko-KSC-EUC-H": {
@@ -2463,7 +2463,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7498) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding KSC-EUC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7265) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding KSC-EUC-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "ko-UniKS-UTF16-H": {
@@ -2471,7 +2471,7 @@
     "recall": 0.0,
     "ascii": false,
     "text": "",
-    "stderr": "thread 'main' (7499) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniKS-UTF16-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "stderr": "thread 'main' (7266) panicked at ~/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pdf-extract-0.12.1/src/lib.rs:986:21:\nunsupported encoding UniKS-UTF16-H\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
     "warned": true
    },
    "control": {

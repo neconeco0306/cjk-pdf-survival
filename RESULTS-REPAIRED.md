@@ -12,25 +12,25 @@ Setup: the same machine and versions as in RESULTS.md
 
 | PDF | pypdf | pdfminer | pdfplumber | pymupdf | pypdfium2 | markitdown | docling_parse | pdftotext | pdfjs-default | pdfjs-cmaps | unpdf | unpdf+pdfjs-dist | pdf-parse | pdf2json | PDFBox | go ledongthuc/pdf | rust pdf-extract | rust lopdf | php smalot/pdfparser | ruby pdf-reader | .NET PdfPig |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ja-90ms-RKSJ-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | WRONG | LOST | ok |
-| ja-90msp-RKSJ-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | WRONG | LOST | ok |
-| ja-90ms-RKSJ-V | WRONG | WRONG | WRONG | ok | LOST | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | WRONG | LOST | ok |
-| ja-EUC-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | WRONG | LOST | ok |
-| ja-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | ok | LOST | ok |
-| ja-UniJIS-UCS2-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | ok | WRONG | ok |
-| ja-UniJIS-UTF16-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok* | ok | ok | ok | ok | ok | error* | ok* | error* | error* | ok | ok | WRONG | ok |
-| nonstandard-ja-Identity-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | ok | ok | ok |
-| zh-GBK-EUC-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | WRONG | LOST | ok |
-| zh-GB-EUC-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | WRONG | LOST | ok |
-| zh-UniGB-UCS2-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | ok | WRONG | ok |
-| zh-UniGB-UTF16-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok* | ok | ok | ok | ok | ok | error* | ok* | error* | error* | ok | ok | WRONG | ok |
-| zh-ETen-B5-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | WRONG | WRONG | ok |
-| zh-UniCNS-UTF16-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok* | ok | ok | ok | ok | ok | error* | ok* | error* | error* | ok | ok | WRONG | ok |
-| ko-KSCms-UHC-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | WRONG | LOST | ok |
-| ko-KSC-EUC-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | WRONG | LOST | ok |
-| ko-UniKS-UTF16-H | WRONG | WRONG | WRONG | ok | ok | WRONG | ok | ok | ok | ok | ok | ok | ok | ok | ok* | error* | error* | ok | ok | LOST | ok |
+| ja-90ms-RKSJ-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| ja-90msp-RKSJ-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| ja-90ms-RKSJ-V | ok | ok | ok | ok | LOST | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | WRONG | ok | ok | ok | ok | ok |
+| ja-EUC-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| ja-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| ja-UniJIS-UCS2-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| ja-UniJIS-UTF16-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| nonstandard-ja-Identity-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| zh-GBK-EUC-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| zh-GB-EUC-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| zh-UniGB-UCS2-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| zh-UniGB-UTF16-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| zh-ETen-B5-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| zh-UniCNS-UTF16-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| ko-KSCms-UHC-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| ko-KSC-EUC-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
+| ko-UniKS-UTF16-H | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok* | ok | ok | ok | ok | ok | ok |
 | control | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok | ok |
-| **lost or wrong without an error, of 16** | **16** | **16** | **16** | **0** | **1** | **16** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | **9** | **16** | **0** |
-| of these, with no warning either | 16 | 16 | 16 | 0 | 1 | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 9 | 16 | 0 |
+| **lost or wrong without an error, of 16** | **0** | **0** | **0** | **0** | **1** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | **0** | **1** | **0** | **0** | **0** | **0** | **0** |
+| of these, with no warning either | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 
 `nonstandard-ja-Identity-H` is not counted: the PDF standard does not allow `Identity-H` with a font that is not embedded (ISO 32000-1, 9.7.5.2). Such files exist anyway.
