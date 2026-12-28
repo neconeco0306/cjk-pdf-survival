@@ -10,6 +10,8 @@ The company name and the title are gone, and the reader reports success. If the 
 
 It happens with PDFs that store text in an encoding such as `90ms-RKSJ-H` or `GBK-EUC-H`. The PDF only names the encoding. The reader needs its own table to decode it, and several popular readers do not have or do not load that table by default.
 
+It is not rare: in [a sample of 651 public Japanese PDFs](https://github.com/neconeco0306/japanese-pdf-survey), 76 (11.7%) lost half or more of their Japanese in pdf.js with default settings.
+
 This repository has 18 small PDFs and a script that checks which readers lose the text.
 
 ## Results
