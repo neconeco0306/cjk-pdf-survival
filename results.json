@@ -1,0 +1,2049 @@
+{
+ "versions": "ubuntu-latest, no CJK fonts unless noted. pypdf 7.4.2, pdfminer.six 20260107, pdfplumber 0.11.11, pymupdf 2.3, pypdfium2 5.16.1, markitdown 0.1.10, poppler 26.01.0, pdfjs-dist 6.5.438, unpdf 3.1.0, pdf-parse 2.4.5",
+ "results": {
+  "pypdf": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "邿讁辑₍螌皋稠誔躮觯軐\nTotal 12,800",
+    "stderr": "Advanced encoding /90msp-RKSJ-H not implemented yet, using utf-16-be instead.",
+    "warned": true
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "상뗡뷱₹ힶ?돴벰닱볒\nTotal 12,800",
+    "stderr": "Advanced encoding /EUC-H not implemented yet, using utf-16-be instead.",
+    "warned": true
+   },
+   "ja-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "䁁㕡㵱℡㥧㝗㙢㍛℡㍴㰰㉱㱒\nTotal 12,800",
+    "stderr": "Advanced encoding /H not implemented yet, using utf-16-be instead.",
+    "warned": true
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "͍͖ͤΎ͏͠ΐ\u0001ΧλΧφ\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "쎻놸벭⃇햰뇝뻗\nTotal 12,800",
+    "stderr": "Advanced encoding /KSCms-UHC-H not implemented yet, using utf-16-be instead.",
+    "warned": true
+   },
+   "ko-KSC-EUC-H": {
+    "result": "garbled",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "쎻놸벭⃇햰뇝뻗\nTotal 12,800",
+    "stderr": "Advanced encoding /KSC-EUC-H not implemented yet, using utf-16-be instead.",
+    "warned": true
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "Advanced encoding /UniKS-UTF16-H not implemented yet, using utf-16-be instead.",
+    "warned": true
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "pdfminer": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請\n求\n書\n\n合\n計\n金\n額\n\n株\n式\n会\n社\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書　合計金額　株式会社\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "せいきゅうしょ カタカナ\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "pdfplumber": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請\n求\n書\n合\n計\n金\n額\n株\n式\n会\n社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "せいきゅうしょ カタカナ\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "pymupdf": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請\n求\n書\n \n合\n計\n金\n額\n \n株\n式\n会\n社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書　合計金額　株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "せいきゅうしょ カタカナ\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "pypdfium2": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書　合計金額　株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "せいきゅうしょ カタカナ\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "markitdown": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:11.842712969 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:11.837092193 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請\n求\n書\n\n合\n計\n金\n額\n\n株\n式\n会\n社\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:12.029430218 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:12.030916776 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書　合計金額　株式会社\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:13.525594420 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:13.531022589 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:13.384377274 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "せいきゅうしょ カタカナ\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:13.549812417 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:14.904207658 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:14.980077577 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:15.041664334 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:15.120642288 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:16.597402826 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:16.679797522 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:16.736484035 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:16.777941986 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:18.095070601 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
+    "stderr": "\u001b[0;93m2026-12-28 10:26:18.317766767 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "warned": false
+   }
+  },
+  "pdftotext": {
+   "ja-90ms-RKSJ-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-Japan1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (346): No font in show",
+    "warned": true
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-Japan1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (346): No font in show",
+    "warned": true
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-Japan1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (346): No font in show",
+    "warned": true
+   },
+   "ja-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-Japan1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (346): No font in show",
+    "warned": true
+   },
+   "ja-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-Japan1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (350): No font in show",
+    "warned": true
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-Japan1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (350): No font in show",
+    "warned": true
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-Japan1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (350): No font in show",
+    "warned": true
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-Japan1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (346): No font in show",
+    "warned": true
+   },
+   "zh-GBK-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (342): No font in show",
+    "warned": true
+   },
+   "zh-GB-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (342): No font in show",
+    "warned": true
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (346): No font in show",
+    "warned": true
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-GB1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (346): No font in show",
+    "warned": true
+   },
+   "zh-ETen-B5-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-CNS1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (342): No font in show",
+    "warned": true
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-CNS1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (346): No font in show",
+    "warned": true
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-Korea1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (330): No font in show",
+    "warned": true
+   },
+   "ko-KSC-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-Korea1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (330): No font in show",
+    "warned": true
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Syntax Error: Missing language pack for 'Adobe-Korea1' mapping\nSyntax Error: Unknown font tag 'F1'\nSyntax Error (334): No font in show",
+    "warned": true
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書\n\n合計金額\n\nTotal 12,800\n\n株式会社",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "pdfjs-default": {
+   "ja-90ms-RKSJ-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "ja-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "ja-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "zh-GBK-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "zh-GB-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "zh-ETen-B5-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "ko-KSC-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".\nWarning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": true
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書   合計金額   株式会社  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   }
+  },
+  "pdfjs-cmaps": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書   合計金額   株式会社  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書   合計金額   株式会社  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書   合計金額   株式会社  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書   合計金額   株式会社  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書   合計金額   株式会社  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書   合計金額   株式会社  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書   合計金額   株式会社  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "せいきゅうしょ   カタカナ  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票   合计金额   有限公司  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票   合计金额   有限公司  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票   合计金额   有限公司  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票   合计金额   有限公司  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票   合計金額   有限公司  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票   合計金額   有限公司  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서   합계   금액  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서   합계   금액  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서   합계   금액  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書   合計金額   株式会社  Total 12,800",
+    "stderr": "Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.",
+    "warned": false
+   }
+  },
+  "unpdf": {
+   "ja-90ms-RKSJ-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "ja-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "ja-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "zh-GBK-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "zh-GB-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "zh-ETen-B5-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "ko-KSC-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800",
+    "stderr": "Warning: loadFont - translateFont failed: \"UnknownErrorException: Ensure that the `cMapUrl` API parameter is provided.\".",
+    "warned": true
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "unpdf+pdfjs-dist": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "せいきゅうしょ カタカナ\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "pdf-parse": {
+   "ja-90ms-RKSJ-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "lost",
+    "recall": 0.0,
+    "ascii": true,
+    "text": "Total 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\nTotal 12,800\n\n-- 1 of 1 --",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "pdftotext + poppler-data": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書\n\n合計金額\n\nTotal 12,800\n\n株式会社",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書\n\n合計金額\n\nTotal 12,800\n\n株式会社",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書\n合計金額\n株式会社\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書\n\n合計金額\n\nTotal 12,800\n\n株式会社",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書\n\n合計金額\n\nTotal 12,800\n\n株式会社",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書\n\n合計金額\n\nTotal 12,800\n\n株式会社",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書\n\n合計金額\n\nTotal 12,800\n\n株式会社",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "せいきゅうしょ\n\nTotal 12,800\n\nカタカナ",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票\n\n合计金额\n\nTotal 12,800\n\n有限公司",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票\n\n合计金额\n\nTotal 12,800\n\n有限公司",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票\n\n合计金额\n\nTotal 12,800\n\n有限公司",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票\n\n合计金额\n\nTotal 12,800\n\n有限公司",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票\n\n合計金額\n\nTotal 12,800\n\n有限公司",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票\n\n合計金額\n\nTotal 12,800\n\n有限公司",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서\n\n합계\n\nTotal 12,800\n\n금액",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서\n\n합계\n\nTotal 12,800\n\n금액",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서\n\n합계\n\nTotal 12,800\n\n금액",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書\n\n合計金額\n\nTotal 12,800\n\n株式会社",
+    "stderr": "",
+    "warned": false
+   }
+  },
+  "pypdfium2 + CJK font": {
+   "ja-90ms-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90msp-RKSJ-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-90ms-RKSJ-V": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書　合計金額　株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ja-UniJIS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "nonstandard-ja-Identity-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "せいきゅうしょ カタカナ\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GBK-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-GB-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UCS2-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniGB-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "发票 合计金额 有限公司\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-ETen-B5-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "zh-UniCNS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "發票 合計金額 有限公司\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSCms-UHC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-KSC-EUC-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "ko-UniKS-UTF16-H": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "청구서 합계 금액\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   },
+   "control": {
+    "result": "ok",
+    "recall": 1.0,
+    "ascii": true,
+    "text": "請求書 合計金額 株式会社\r\nTotal 12,800",
+    "stderr": "",
+    "warned": false
+   }
+  }
+ }
+}

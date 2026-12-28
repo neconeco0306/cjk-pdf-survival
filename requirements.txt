@@ -1,0 +1,6 @@
+pypdf
+pdfminer.six
+pdfplumber
+pymupdf
+pypdfium2
+markitdown[pdf]

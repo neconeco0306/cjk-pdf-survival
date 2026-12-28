@@ -1,0 +1,84 @@
+# cjk-pdf-survival
+
+Give a PDF reader an older Japanese, Chinese or Korean invoice, and you may get back only this:
+
+```
+Total 12,800
+```
+
+The company name and the title are gone, and the reader reports success. If the text then goes to a search index or an AI model, nothing tells it that part of the page is missing.
+
+It happens with PDFs that store text in an encoding such as `90ms-RKSJ-H` or `GBK-EUC-H`. The PDF only names the encoding. The reader needs its own table to decode it, and several popular readers do not have or do not load that table by default.
+
+This repository has 18 small PDFs and a script that checks which readers lose the text.
+
+## Results
+
+16 PDFs, one per encoding, each with one line of Japanese, Chinese or Korean and one line of ASCII. Default settings on a clean Ubuntu machine, unless noted.
+
+| Reader | Lost or wrong, no error | Warning printed |
+|---|---|---|
+| pdf-parse | 16 of 16 | **no** |
+| pdf.js (`pdfjs-dist`) | 16 of 16 | yes |
+| unpdf | 16 of 16 | yes |
+| Poppler `pdftotext` without `poppler-data` | 16 of 16 | yes |
+| pypdf | 5 of 16, wrong characters | yes |
+| pypdfium2, no CJK font on the machine | 1 of 16, the vertical one | **no** |
+| pdf.js with `cMapUrl` | 0 | |
+| unpdf with `pdfjs-dist` installed | 0 | |
+| Poppler with `poppler-data` | 0 | |
+| pypdfium2 with a CJK font on the machine | 0 | |
+| pdfminer.six, pdfplumber, PyMuPDF, MarkItDown | 0 | |
+
+Measured on 2026-12-28. [RESULTS.md](RESULTS.md) has every file and the versions, and GitHub Actions measures it again each month. If it differs from this table, trust RESULTS.md.
+
+## Fix
+
+**pdf.js and pdf-parse.** Say where the tables are. They come with `pdfjs-dist`:
+
+```js
+import path from "node:path";
+import { createRequire } from "node:module";
+
+const cMapUrl = path.join(path.dirname(createRequire(import.meta.url).resolve("pdfjs-dist/package.json")), "cmaps") + "/";
+getDocument({ data, cMapUrl, cMapPacked: true });      // pdf-parse: new PDFParse({ data, cMapUrl, cMapPacked: true })
+```
+
+**unpdf.** Install `pdfjs-dist` next to it. In Node.js it then finds the tables by itself.
+
+**Poppler.** Install `poppler-data`. On Debian and Ubuntu it is only a recommended package, so `apt-get install --no-install-recommends poppler-utils`, common in Docker images, leaves it out.
+
+**pypdf.** Watch for `Advanced encoding ... not implemented yet` in the log. It is a hint, not a verdict: `UniKS-UTF16-H` logs it and is still read correctly.
+
+To find such files among your own PDFs, use [pdf-missing-cjk](https://github.com/neconeco0306/pdf-missing-cjk).
+
+## Use the PDFs in your own tests
+
+Copy `pdfs/`. `expected.json` has the correct text for each file. They contain no one else's font data and are MIT licensed. `control.pdf` needs no table and should work everywhere. `nonstandard-ja-Identity-H.pdf` breaks a rule of the PDF standard, so it is not counted, but files like it exist.
+
+To add a reader, add a function to `read.py` or `read.mjs`, and its name to `score.py`. To run it:
+
+```
+pip install -r requirements.txt
+python score.py --readers pypdf pdfminer
+```
+
+## Limits
+
+- The PDFs are synthetic: one short line per encoding. The numbers say how many encodings fail, not how often it happens with real files.
+- One real example: a [77-page guide from Japan's METI](https://web.archive.org/web/20130120233837/http://www.meti.go.jp/policy/alcohol/1seizo-tebiki.pdf) gives 476 characters in pdf.js without the tables and 45,868 with them.
+- Only text extraction is tested, not how the page looks. Scans and layout are not covered.
+- `ok` means the exact line came back, ignoring spaces. The right characters in another order count as wrong.
+- pdf.js looks at the encoding, not at whether the font is embedded. The test files do not embed fonts, and I have not tested ones that do.
+
+Written with an AI assistant (Claude). MIT license.
+
+---
+
+## 日本語
+
+古い作りの日本語・中国語・韓国語のPDFを読ませると、**文字だけが消えて、エラーも出ない**道具があります。PDFには文字コードの名前だけが書いてあり、読む側が変換の表を持っていないと読めないためです。どの道具で起きるかを、小さなPDFで調べました。
+
+pdf.js、unpdf、pdf-parse と、`poppler-data` のない Poppler は、16種類すべてで文字が消えました。pdf-parse は警告も出しません。どれも、上の「Fix」の設定か追加の部品で直せます。pypdf は5種類で違う字を返しました。
+
+PDFは自由に自分の試験に使えます。
