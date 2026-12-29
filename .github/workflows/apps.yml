@@ -28,3 +28,18 @@ jobs:
           chmod -R a+rX pdfs other; npm pack pdfjs-dist@2.16.105 --silent && tar xzf pdfjs-dist-*.tgz package/cmaps && chmod -R a+rX package
           docker pull -q mintplexlabs/anythingllm:1.21.0; docker image inspect mintplexlabs/anythingllm:1.21.0 --format '{{index .RepoDigests 0}}'
           docker run --rm --network none -v "$PWD/pdfs:/pdfs:ro" -v "$PWD/other/anythingllm:/w:ro" -v "$PWD/package/cmaps:/maps:ro" --entrypoint node mintplexlabs/anythingllm:1.21.0 /w/read.js /app/collector/processSingleFile/convert/asPDF/PDFLoader/index.js /maps
+  cherry-studio:          # Cherry Studio's own src/main/utils/pdf.ts, with the versions it pins
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: {persist-credentials: false}
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: {persist-credentials: false, repository: CherryHQ/cherry-studio, ref: main, path: cherry, sparse-checkout: "src/main/utils"}
+      - run: |
+          git -C cherry log -1 --format='cherry-studio %H %cI'; grep '"version"' cherry/package.json; grep -oE '(pdf-parse|pdfjs-dist)@[0-9.]+' cherry/pnpm-lock.yaml | sort -u
+          mkdir w && cp cherry/src/main/utils/pdf.ts w/ && cd w && echo '{"type":"module"}' > package.json
+          npm install --ignore-scripts --no-audit --no-fund pdf-parse@2.4.5 pdfjs-dist@5.4.296 tsx@4 2>&1 | tail -2
+          npx tsx ../other/cherry-studio/read.mts pdf.ts ../pdfs 2> err.txt || tail -30 err.txt; sort err.txt | uniq -c | sort -rn | cut -c1-220 | head -5
+          echo "== with cMapUrl"; sed -i 's#new PDFParse({ ...options, CanvasFactory })#new PDFParse({ ...options, CanvasFactory, cMapUrl: process.cwd() + "/node_modules/pdfjs-dist/cmaps/", cMapPacked: true })#' pdf.ts; grep -c cMapUrl pdf.ts
+          npx tsx ../other/cherry-studio/read.mts pdf.ts ../pdfs
