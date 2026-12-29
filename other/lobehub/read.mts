@@ -1,4 +1,4 @@
-// Runs LobeHub's own two PDF loaders on every PDF in a folder: read.ts LOBEHUB_CHECKOUT PDFS
+// Runs LobeHub's own two PDF loaders on every PDF in a folder: read.mts LOBEHUB_CHECKOUT PDFS
 import fs from "node:fs"; import path from "node:path"; import { pathToFileURL } from "node:url";
 const [lobe, dir] = process.argv.slice(2), load = (p: string) => import(pathToFileURL(path.resolve(lobe, p)).href), want = JSON.parse(fs.readFileSync(path.join(dir, "expected.json"), "utf8"));
 for (const k of ["log", "warn", "info"] as const) { const old = console[k]; console[k] = (...a: any[]) => old(...a.map(x => String(x).slice(0, 200))); }

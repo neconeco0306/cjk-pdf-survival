@@ -15,9 +15,9 @@ jobs:
           git -C lobehub log -1 --format='lobehub %H %cI'; cd lobehub; grep -E '"(version|pdf-parse|pdfjs-dist)"' package.json packages/file-loaders/package.json
           mkdir ../w && mv packages src ../w/ && cd ../w && echo '{"type":"module"}' > package.json
           npm install --ignore-scripts --no-audit --no-fund pdfjs-dist@5.4.530 pdf-parse@1.1.4 debug@4 tsx@4 2>&1 | tail -2
-          npx tsx ../other/lobehub/read.ts . ../pdfs 2> err.txt || tail -30 err.txt; sort err.txt | uniq -c | sort -rn | cut -c1-220 | head -8
+          npx tsx ../other/lobehub/read.mts . ../pdfs 2> err.txt || tail -30 err.txt; sort err.txt | uniq -c | sort -rn | cut -c1-220 | head -8
           echo "== with cMapUrl in the file loader"; sed -i 's#useSystemFonts: true,#useSystemFonts: true, cMapUrl: process.cwd() + "/node_modules/pdfjs-dist/cmaps/", cMapPacked: true,#' packages/file-loaders/src/loaders/pdf/index.ts
-          npx tsx ../other/lobehub/read.ts . ../pdfs 2>/dev/null | cut -d'|' -f1,2 | tail -19
+          npx tsx ../other/lobehub/read.mts . ../pdfs 2>/dev/null | cut -d'|' -f1,2 | tail -19
   anythingllm:            # the real AnythingLLM image
     runs-on: ubuntu-latest
     timeout-minutes: 15
