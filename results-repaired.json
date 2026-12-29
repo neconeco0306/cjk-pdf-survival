@@ -737,7 +737,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:14.625191317 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:03:58.335515812 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-90msp-RKSJ-H": {
@@ -745,7 +745,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:14.690381805 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:03:58.319793973 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-90ms-RKSJ-V": {
@@ -753,7 +753,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請\n求\n書\n\n合\n計\n金\n額\n\n株\n式\n会\n社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:14.682324808 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:03:58.405353042 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-EUC-H": {
@@ -761,7 +761,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:14.700398201 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:03:58.455476095 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-H": {
@@ -769,7 +769,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書　合計金額　株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:15.274709462 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:03:59.250581296 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-UniJIS-UCS2-H": {
@@ -777,7 +777,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:15.398474928 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:03:59.308463117 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ja-UniJIS-UTF16-H": {
@@ -785,7 +785,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:15.503836921 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:03:59.311475168 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "nonstandard-ja-Identity-H": {
@@ -793,7 +793,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "せいきゅうしょ カタカナ\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:15.507802616 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:03:59.637430975 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-GBK-EUC-H": {
@@ -801,7 +801,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "发票 合计金额 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:15.986025187 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:04:00.275099175 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-GB-EUC-H": {
@@ -809,7 +809,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "发票 合计金额 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:16.106186321 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:04:00.338557242 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-UniGB-UCS2-H": {
@@ -817,7 +817,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "发票 合计金额 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:16.237543217 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:04:00.293066918 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-UniGB-UTF16-H": {
@@ -825,7 +825,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "发票 合计金额 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:16.387870340 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:04:00.785006809 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-ETen-B5-H": {
@@ -833,7 +833,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "發票 合計金額 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:16.780650238 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:04:01.239520671 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "zh-UniCNS-UTF16-H": {
@@ -841,7 +841,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "發票 合計金額 有限公司\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:16.881366541 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:04:01.262372236 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ko-KSCms-UHC-H": {
@@ -849,7 +849,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "청구서 합계 금액\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:16.991005001 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:04:01.409326337 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ko-KSC-EUC-H": {
@@ -857,7 +857,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "청구서 합계 금액\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:17.169384869 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:04:01.714367493 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "ko-UniKS-UTF16-H": {
@@ -865,7 +865,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "청구서 합계 금액\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:17.494018727 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:04:02.243328833 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    },
    "control": {
@@ -873,7 +873,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "請求書 合計金額 株式会社\n\nTotal 12,800",
-    "stderr": "\u001b[0;93m2026-12-28 14:53:17.699624721 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+    "stderr": "\u001b[0;93m2026-12-29 18:04:02.322735017 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
     "warned": false
    }
   },
@@ -2051,7 +2051,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:27 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Gothic",
+    "stderr": "Dec 29, 2026 6:04:15 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Gothic",
     "warned": true
    },
    "ja-90msp-RKSJ-H": {
@@ -2059,7 +2059,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:27 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-PGothic",
+    "stderr": "Dec 29, 2026 6:04:16 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-PGothic",
     "warned": true
    },
    "ja-90ms-RKSJ-V": {
@@ -2067,7 +2067,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請\n求\n書\n \n合\n計\n金\n額\n \n株\n式\n会\n社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:26 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Mincho",
+    "stderr": "Dec 29, 2026 6:04:16 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Mincho",
     "warned": true
    },
    "ja-EUC-H": {
@@ -2075,7 +2075,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:27 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Ryumin-Light",
+    "stderr": "Dec 29, 2026 6:04:16 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Ryumin-Light",
     "warned": true
    },
    "ja-H": {
@@ -2083,7 +2083,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請求書　合計金額　株式会社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:28 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Ryumin-Light",
+    "stderr": "Dec 29, 2026 6:04:17 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Ryumin-Light",
     "warned": true
    },
    "ja-UniJIS-UCS2-H": {
@@ -2091,7 +2091,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:28 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HeiseiKakuGo-W5",
+    "stderr": "Dec 29, 2026 6:04:18 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HeiseiKakuGo-W5",
     "warned": true
    },
    "ja-UniJIS-UTF16-H": {
@@ -2099,7 +2099,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n請求書 合計金額 株式会社\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:28 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font KozMinPr6N-Regular",
+    "stderr": "Dec 29, 2026 6:04:18 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font KozMinPr6N-Regular",
     "warned": true
    },
    "nonstandard-ja-Identity-H": {
@@ -2107,7 +2107,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\nせいきゅうしょ カタカナ\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:28 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Gothic",
+    "stderr": "Dec 29, 2026 6:04:18 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MS-Gothic",
     "warned": true
    },
    "zh-GBK-EUC-H": {
@@ -2115,7 +2115,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n发票 合计金额 有限公司\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:29 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font SimSun",
+    "stderr": "Dec 29, 2026 6:04:19 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font SimSun",
     "warned": true
    },
    "zh-GB-EUC-H": {
@@ -2123,7 +2123,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n发票 合计金额 有限公司\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:29 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font STSong-Light",
+    "stderr": "Dec 29, 2026 6:04:20 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font STSong-Light",
     "warned": true
    },
    "zh-UniGB-UCS2-H": {
@@ -2131,7 +2131,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n发票 合计金额 有限公司\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:29 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font STSong-Light",
+    "stderr": "Dec 29, 2026 6:04:20 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font STSong-Light",
     "warned": true
    },
    "zh-UniGB-UTF16-H": {
@@ -2139,7 +2139,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n发票 合计金额 有限公司\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:30 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font SimHei",
+    "stderr": "Dec 29, 2026 6:04:20 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font SimHei",
     "warned": true
    },
    "zh-ETen-B5-H": {
@@ -2147,7 +2147,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n發票 合計金額 有限公司\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:31 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MingLiU",
+    "stderr": "Dec 29, 2026 6:04:21 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MingLiU",
     "warned": true
    },
    "zh-UniCNS-UTF16-H": {
@@ -2155,7 +2155,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n發票 合計金額 有限公司\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:31 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MSung-Light",
+    "stderr": "Dec 29, 2026 6:04:22 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font MSung-Light",
     "warned": true
    },
    "ko-KSCms-UHC-H": {
@@ -2163,7 +2163,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n청구서 합계 금액\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:31 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Batang",
+    "stderr": "Dec 29, 2026 6:04:22 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font Batang",
     "warned": true
    },
    "ko-KSC-EUC-H": {
@@ -2171,7 +2171,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n청구서 합계 금액\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:31 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HYSMyeongJo-Medium",
+    "stderr": "Dec 29, 2026 6:04:22 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HYSMyeongJo-Medium",
     "warned": true
    },
    "ko-UniKS-UTF16-H": {
@@ -2179,7 +2179,7 @@
     "recall": 1.0,
     "ascii": true,
     "text": "The encoding parameter is ignored when writing to the console.\n청구서 합계 금액\nTotal 12,800",
-    "stderr": "Dec 28, 2026 2:53:32 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HYGoThic-Medium",
+    "stderr": "Dec 29, 2026 6:04:23 PM org.apache.pdfbox.pdmodel.font.PDCIDFontType2 findFontOrSubstitute\nWARNING: Using fallback font LiberationSans for CID-keyed TrueType font HYGoThic-Medium",
     "warned": true
    },
    "control": {
