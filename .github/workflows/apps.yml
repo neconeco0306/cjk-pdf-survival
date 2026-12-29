@@ -43,3 +43,26 @@ jobs:
           npx tsx ../other/cherry-studio/read.mts pdf.ts ../pdfs 2> err.txt || tail -30 err.txt; sort err.txt | uniq -c | sort -rn | cut -c1-220 | head -5
           echo "== with cMapUrl"; sed -i 's#new PDFParse({ ...options, CanvasFactory })#new PDFParse({ ...options, CanvasFactory, cMapUrl: process.cwd() + "/node_modules/pdfjs-dist/cmaps/", cMapPacked: true })#' pdf.ts; grep -c cMapUrl pdf.ts
           npx tsx ../other/cherry-studio/read.mts pdf.ts ../pdfs
+  slices:                 # one function each, cut out of the app's source and run unchanged
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {app: librechat, repo: LibreChat-AI/LibreChat, file: packages/api/src/files/documents/crud.ts, pdfjs: 5.5.207}
+          - {app: chatbox, repo: chatboxai/chatbox, file: src/main/file-parser.ts, pdfjs: 6.0.227}
+          - {app: big-agi, repo: enricoros/big-AGI, file: src/common/util/pdfUtils.ts, pdfjs: 5.4.54}
+    env: {APP: "${{ matrix.app }}", FILE: "${{ matrix.file }}", PDFJS: "${{ matrix.pdfjs }}"}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: {persist-credentials: false}
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: {persist-credentials: false, repository: "${{ matrix.repo }}", path: app, sparse-checkout: "${{ matrix.file }}", sparse-checkout-cone-mode: false}
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with: {node-version: 24}
+      - run: |
+          git -C app log -1 --format="$APP %H %cI"; mkdir w; cd w; echo '{"type":"module"}' > package.json
+          npm install --ignore-scripts --no-audit --no-fund "pdfjs-dist@$PDFJS" tsx@4 2>&1 | tail -1
+          npx tsx ../other/slices/read.mjs "$APP" "../app/$FILE" ../pdfs 2> err.txt || tail -30 err.txt; sort err.txt | uniq -c | sort -rn | cut -c1-200 | head -4
+          npx tsx ../other/slices/read.mjs "$APP" "../app/$FILE" ../pdfs cmaps 2>&1
