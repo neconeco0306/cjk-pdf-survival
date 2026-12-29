@@ -42,6 +42,23 @@ Two Rust readers fail openly instead, so your program can notice. pdf-extract pa
 
 Measured on 2026-12-28. [RESULTS.md](RESULTS.md) has every file and the versions, and GitHub Actions measures it again each month. If it differs from this table, trust RESULTS.md.
 
+## AI apps that read PDFs this way
+
+I ran each app's own PDF text code on the 17 PDFs that need a table. "Lost" means that no Japanese, Chinese or Korean was left, only `Total 12,800`.
+
+| App | Lost | With the tables | Report |
+|---|---|---|---|
+| n8n 3.7.6, the real image | 17 of 17 | not run | [#48864](https://github.com/n8n-io/n8n/issues/48864) |
+| AnythingLLM 1.21.0, the loader inside the real image | 17 of 17 | 0 of 17 | [#8039](https://github.com/Mintplex-Labs/anything-llm/issues/8039) |
+| LobeHub, file loader | 17 of 17 | 0 of 17 | [#26247](https://github.com/lobehub/lobehub/issues/26247) |
+| LobeHub, knowledge base loader | 17 of 17 | no setting for it | same |
+| Cherry Studio, `extractPdfText` | 17 of 17 | 0 of 17 | [#31025](https://github.com/CherryHQ/cherry-studio/issues/31025) |
+| LibreChat, `readPdfPages` | 17 of 17 | 0 of 17 | [#22017](https://github.com/LibreChat-AI/LibreChat/issues/22017) |
+| Chatbox, `parsePdf` | 17 of 17 | 0 of 17 | [#4251](https://github.com/chatboxai/chatbox/issues/4251) |
+| big-AGI, `pdfToText`, in Node.js instead of a browser | 17 of 17 | 0 of 17 | [#1344](https://github.com/enricoros/big-AGI/issues/1344) |
+
+n8n was run on 2026-12-28 ([workflow](.github/workflows/n8n.yml)), the others on 2026-12-30 with the source of that day ([workflow](.github/workflows/apps.yml)). Except for n8n, I ran the reading code, not the whole app. Some apps send a PDF straight to models that accept it, and then this code is not used.
+
 ## Fix
 
 **pdf.js and pdf-parse.** Say where the tables are. They come with `pdfjs-dist`:
@@ -95,6 +112,8 @@ Written with an AI assistant (Claude). MIT license.
 古い作りの日本語・中国語・韓国語のPDFを読ませると、**文字だけが消えて、エラーも出ない**道具があります。PDFには文字コードの名前だけが書いてあり、読む側が変換の表を持っていないと読めないためです。どの道具で起きるかを、小さなPDFで調べました。
 
 pdf.js、unpdf、pdf-parse と、`poppler-data` のない Poppler は、16種類すべてで文字が消えました。pdf-parse は警告も出しません。どれも、上の「Fix」の設定か追加の部品で直せます。pypdf は5種類で違う字を返しました。
+
+AIアプリの n8n、AnythingLLM、LobeHub、Cherry Studio、LibreChat、Chatbox、big-AGI も、PDFを読む部分を動かすと、試した17個すべてで文字が消えました。どれも開発元に報告しました。
 
 Ruby の pdf-reader と PHP の smalot/pdfparser は16種類すべて、Go の ledongthuc/pdf は14種類で、**警告もなく違う字を返します**。空ではないので、「文字が取れたか」を見るだけでは気づけません。
 
