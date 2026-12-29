@@ -1,0 +1,43 @@
+name: cherry-fix
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+defaults: {run: {shell: bash}}
+jobs:
+  test:                   # Cherry Studio's own test setup, before and after other/cherry-studio/fix.patch
+    strategy:
+      fail-fast: false
+      matrix: {os: [ubuntu-latest, windows-latest]}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    env: {PDFS: "${{ github.workspace }}/lab/pdfs"}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: {persist-credentials: false, path: lab}
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: {persist-credentials: false, repository: CherryHQ/cherry-studio, ref: 32994ea938ab87763f522d6fc3909a60d8846006, path: cherry}
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with: {node-version: 26.15.1}
+      - name: install
+        working-directory: cherry
+        run: npm install -g pnpm@12.6.0 >/dev/null; pnpm install --frozen-lockfile 2>&1 | tail -15
+      - name: apply the patch
+        working-directory: cherry
+        run: |
+          git -c core.autocrlf=false apply --check ../lab/other/cherry-studio/fix.patch && git apply ../lab/other/cherry-studio/fix.patch && git status --short
+          cp ../lab/other/cherry-studio/all17.test.ts src/main/utils/__tests__/all17.test.ts
+      - name: before (tests from the patch, pdf.ts from main; must fail)
+        working-directory: cherry
+        run: |
+          cp src/main/utils/pdf.ts ../pdf.fixed.ts; git checkout -q HEAD -- src/main/utils/pdf.ts
+          if pnpm test:main src/main/utils/__tests__/pdf.test.ts src/main/utils/__tests__/all17.test.ts > before.txt 2>&1; then echo "did not fail"; exit 1; fi
+          grep -aE '✓|✗|×|FAIL|Tests|AssertionError|expected ' before.txt | cut -c1-200 | head -70; cp ../pdf.fixed.ts src/main/utils/pdf.ts
+      - name: after
+        working-directory: cherry
+        run: pnpm test:main src/main/utils/__tests__/pdf.test.ts src/main/utils/__tests__/pdf.lazy.test.ts src/main/utils/__tests__/pdfText.test.ts src/main/utils/__tests__/all17.test.ts src/main/ai/messages/__tests__/attachmentTextExtraction.test.ts src/main/features/fileProcessing 2>&1 | tail -60
+      - name: types, lint and format
+        if: matrix.os == 'ubuntu-latest'
+        working-directory: cherry
+        run: |
+          rm src/main/utils/__tests__/all17.test.ts; F="src/main/utils/pdf.ts src/main/utils/__tests__/pdf.test.ts src/main/utils/__tests__/pdf.lazy.test.ts"
+          r=0; pnpm exec oxfmt --check $F || { r=1; pnpm exec oxfmt --write $F; git diff > ../formatted.patch; cat ../formatted.patch; }
+          pnpm exec oxlint --deny-warnings $F || r=1; pnpm typecheck:node || r=1; exit $r

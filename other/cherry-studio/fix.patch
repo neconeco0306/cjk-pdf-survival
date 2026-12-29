@@ -1,0 +1,121 @@
+diff --git a/src/main/utils/__tests__/pdf.lazy.test.ts b/src/main/utils/__tests__/pdf.lazy.test.ts
+index c3263a9..d19fb24 100644
+--- a/src/main/utils/__tests__/pdf.lazy.test.ts
++++ b/src/main/utils/__tests__/pdf.lazy.test.ts
+@@ -60,7 +60,7 @@ describe('extractPdfText module loading', () => {
+     await expect(extractPdfText(data)).resolves.toBe('Hello')
+ 
+     expect(pdfParseLoadedAfterWorker).toBe(true)
+-    expect(constructorMock).toHaveBeenCalledWith({ data, CanvasFactory })
++    expect(constructorMock).toHaveBeenCalledWith(expect.objectContaining({ data, CanvasFactory }))
+     expect(getTextMock).toHaveBeenCalled()
+     expect(destroyMock).toHaveBeenCalled()
+   })
+diff --git a/src/main/utils/__tests__/pdf.test.ts b/src/main/utils/__tests__/pdf.test.ts
+index df07bab..aecd51a 100644
+--- a/src/main/utils/__tests__/pdf.test.ts
++++ b/src/main/utils/__tests__/pdf.test.ts
+@@ -2,8 +2,9 @@ import { mkdtemp, rm, writeFile } from 'node:fs/promises'
+ import { tmpdir } from 'node:os'
+ import path from 'node:path'
+ 
+-import { PDFDocument } from 'pdf-lib'
+-import { afterEach, beforeEach, describe, expect, it } from 'vitest'
++import { application } from '@application'
++import { PDFDocument, PDFName, PDFString } from 'pdf-lib'
++import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+ 
+ import { extractPdfText, getPdfPageCount } from '../pdf'
+ 
+@@ -23,6 +24,49 @@ const MINIMAL_PDF_BASE64 = [
+   'Rgo='
+ ].join('')
+ 
++/** A page whose font names the predefined CMap `UniGB-UCS2-H` and embeds neither a font file nor a ToUnicode map. */
++async function createPredefinedCMapPdf(text: string): Promise<Uint8Array> {
++  const document = await PDFDocument.create()
++  const { context } = document
++  const descriptor = context.register(
++    context.obj({
++      Type: 'FontDescriptor',
++      FontName: 'STSong-Light',
++      Flags: 4,
++      FontBBox: [-25, -254, 1000, 880],
++      ItalicAngle: 0,
++      Ascent: 880,
++      Descent: -120,
++      CapHeight: 880,
++      StemV: 93
++    })
++  )
++  const cidFont = context.register(
++    context.obj({
++      Type: 'Font',
++      Subtype: 'CIDFontType0',
++      BaseFont: 'STSong-Light',
++      CIDSystemInfo: { Registry: PDFString.of('Adobe'), Ordering: PDFString.of('GB1'), Supplement: 4 },
++      FontDescriptor: descriptor
++    })
++  )
++  const font = context.register(
++    context.obj({
++      Type: 'Font',
++      Subtype: 'Type0',
++      BaseFont: 'STSong-Light',
++      Encoding: 'UniGB-UCS2-H',
++      DescendantFonts: [cidFont]
++    })
++  )
++  const ucs2 = Array.from(text, (char) => char.charCodeAt(0).toString(16).padStart(4, '0')).join('')
++  const page = document.addPage()
++  page.node.setFontDictionary(PDFName.of('F1'), font)
++  page.node.addContentStream(context.register(context.stream(`BT /F1 14 Tf 72 700 Td <${ucs2}> Tj ET`)))
++
++  return document.save()
++}
++
+ let tempDir: string
+ 
+ beforeEach(async () => {
+@@ -53,6 +97,16 @@ describe('extractPdfText', () => {
+     expect(text).toContain('Hello')
+   })
+ 
++  it('should extract CJK text that uses a predefined CMap', async () => {
++    vi.spyOn(application, 'getPath').mockImplementation((key) => {
++      if (key !== 'feature.pdfjs.cmaps') throw new Error(`Unexpected application.getPath key in test: ${key}`)
++      return path.resolve('node_modules', 'pdfjs-dist', 'cmaps')
++    })
++
++    const text = await extractPdfText(await createPredefinedCMapPdf('发票合计金额'))
++    expect(text).toContain('发票合计金额')
++  })
++
+   it('should throw on invalid PDF data', async () => {
+     await expect(extractPdfText('not-valid-base64-pdf')).rejects.toThrow()
+   })
+diff --git a/src/main/utils/pdf.ts b/src/main/utils/pdf.ts
+index 78b54e4..e9b41bd 100644
+--- a/src/main/utils/pdf.ts
++++ b/src/main/utils/pdf.ts
+@@ -1,5 +1,6 @@
+ import { pathToFileURL } from 'node:url'
+ 
++import { application } from '@application'
+ import type { LoadParameters } from 'pdf-parse'
+ 
+ export async function getPdfPageCount(filePath: string): Promise<number> {
+@@ -59,5 +60,12 @@ export async function createPdfParser(options: LoadParameters) {
+   const { CanvasFactory } = await import('pdf-parse/worker')
+   const { PDFParse } = await import('pdf-parse')
+ 
+-  return new PDFParse({ ...options, CanvasFactory })
++  return new PDFParse({
++    ...options,
++    CanvasFactory,
++    // Without the CMaps, pdf.js drops text whose font names a predefined one (e.g. `UniGB-UCS2-H`).
++    // pdf.js requires the trailing slash.
++    cMapUrl: `${application.getPath('feature.pdfjs.cmaps')}/`,
++    cMapPacked: true
++  })
+ }
