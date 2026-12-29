@@ -11,6 +11,7 @@ jobs:
     timeout-minutes: 20
     env: {PDFS: "${{ github.workspace }}/lab/pdfs"}
     steps:
+      - run: git config --global core.autocrlf false      # else the patch does not apply on Windows
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: {persist-credentials: false, path: lab}
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -23,7 +24,9 @@ jobs:
       - name: apply the patch
         working-directory: cherry
         run: |
-          git -c core.autocrlf=false apply --check ../lab/other/cherry-studio/fix.patch && git apply ../lab/other/cherry-studio/fix.patch && git status --short
+          git apply ../lab/other/cherry-studio/fix.patch
+          grep -q cMapUrl src/main/utils/pdf.ts
+          git status --short
           cp ../lab/other/cherry-studio/all17.test.ts src/main/utils/__tests__/all17.test.ts
       - name: before (tests from the patch, pdf.ts from main; must fail)
         working-directory: cherry
