@@ -1,0 +1,17 @@
+name: pypdf-more
+on: { push: { branches: [pypdf-more] } }
+permissions: { contents: read }
+jobs:
+  t:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with: { repository: neconeco0306/pypdf, ref: more-chinese-cmaps, persist-credentials: false, fetch-depth: 2 }
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.13' }
+      - run: pip install -q -e '.[full]' pytest pytest-timeout pytest-socket pytest-xdist pytest-benchmark ruff fpdf2 pyyaml
+      - run: python -m pytest tests/test_cmap.py -q -n 4 -m "not enable_socket and not samples" 2>&1 | tail -15
+      - run: ruff check pypdf/_cmap.py tests/test_cmap.py
+      - name: the new tests fail without the change
+        run: git checkout -q HEAD~1 -- pypdf/_cmap.py && (python -m pytest tests/test_cmap.py -q -k chinese_cmap 2>&1 | tail -9)
